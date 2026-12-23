@@ -6746,3 +6746,20 @@ ITL LLC
 134.195.88.0/23
 #AS137409 GSL Networks Pty LTD
 151.240.50.0/24
+# Miscellaneous attempts on main website
+# Wowrack.com, Hydra Communications Ltd, Rethem Hosting LLC
+# HOSTGNOME LTD, CariNet, Inc., Contabo Inc.
+# Majestic Hosting Solutions, LLC, M247 Europe SRL, Ahrefs Pte Ltd
+216.244.64.0/19
+2.57.17.0/24
+104.152.52.0/24
+5.252.83.0/24
+185.91.69.0/24
+209.126.128.0/17
+147.93.128.0/20
+217.146.80.0/20
+192.177.111.0/24
+146.70.25.0/24
+168.100.144.0/20
+85.208.96.0/24
+185.191.171.0/24
