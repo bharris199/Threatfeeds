@@ -6750,3 +6750,8 @@ ITL LLC
 146.70.25.0/24
 # 2pifi on Cloudflare
 90.96.176.0/20
+# Hydra Communications - European - see GreyNoise.io - AS25369, these are US and CDN CIDRs
+78.143.224.0/21
+72.9.168.0/22
+217.144.180.0/22
+45.66.94.0/23
